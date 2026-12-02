@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>국내 데이터 인허가 모델 검토 · TB 공동연구</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+:root{--bg:#f5f7fb;--surface:#fff;--surface-2:#f0f3f9;--border:#dfe5ef;--text-1:#1c2940;--text-2:#53627a;--text-3:#6c7890;--accent:#365ee8;--accent-bg:#edf2ff;
+--green:#047857;--green-bg:#ecfdf5;--green-bd:#a7f3d0;--amber:#b45309;--amber-bg:#fffbeb;--amber-bd:#fde68a;--red:#b91c1c;--red-bg:#fef2f2;--red-bd:#fecaca}
+*{box-sizing:border-box;margin:0;padding:0}
+html{zoom:1.12}
+html,body{background:var(--bg);color:var(--text-1);font-family:'Pretendard Variable',Pretendard,"Malgun Gothic",sans-serif;font-size:13.5px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.page{max-width:1180px;margin:0 auto;padding:26px 24px 36px;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.05em;color:var(--accent)}
+h1{font-size:24px;font-weight:800;letter-spacing:-.035em;line-height:1.4;margin:6px 0 6px}
+h2{font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:12px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+h2 .no{color:var(--accent);font-size:13px}
+h2 small{margin-left:auto;font-size:11px;font-weight:500;color:var(--text-3)}
+h3{font-size:13.5px;font-weight:800;margin:14px 0 6px}
+p{color:var(--text-2)}
+.lead{font-size:13.5px;max-width:920px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.badge{font-size:11px;font-weight:700;color:var(--text-2);background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:3px 10px}
+.concl{margin-top:14px;background:#1c2940;color:#fff;border-radius:12px;padding:14px 18px}
+.concl b.h{display:block;font-size:12px;color:#a5b4fc;margin-bottom:4px}
+.concl li{margin-left:18px;line-height:1.85}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:15px 16px;position:relative;overflow:hidden}
+.kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c)}
+.kpi span{font-size:11.5px;font-weight:700;color:var(--text-2)}
+.kpi b{display:block;font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.3;margin-top:3px}
+.kpi p{font-size:11.5px;color:var(--text-3)}
+.verdicts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.v{border:1px solid;border-radius:14px;padding:14px 16px}
+.v h3{margin:6px 0 4px;font-size:14px}.v p{font-size:12.5px}
+.v.ok{background:var(--green-bg);border-color:var(--green-bd)}.v.warn{background:var(--amber-bg);border-color:var(--amber-bd)}.v.no{background:var(--red-bg);border-color:var(--red-bd)}
+.st{display:inline-block;font-size:10.5px;font-weight:800;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.st.ok{background:var(--green);color:#fff}.st.warn{background:var(--amber);color:#fff}.st.no{background:var(--red);color:#fff}.st.grey{background:var(--surface-2);color:var(--text-2)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:var(--surface-2);color:var(--text-2);font-size:11px;text-align:left;padding:8px 10px;font-weight:700}
+td{padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.65}
+td.k{font-weight:700}
+td.k small{display:block;font-weight:500;color:var(--text-3);font-size:11px}
+tr.grp td{background:#f0f3f9;font-size:11px;font-weight:800;color:#365ee8;letter-spacing:.03em;padding:6px 10px}
+td.rk{color:#6c7890;font-weight:700;text-align:center}
+td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+tr.me td{background:var(--accent-bg)}
+tr.me2 td{background:var(--red-bg)}
+.fig{background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:14px 16px 10px;margin-top:12px}
+.fig .t{font-size:12px;font-weight:800;color:var(--text-2);margin-bottom:6px}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:12px;color:var(--text-2);margin-top:6px}.cap b{color:var(--text-1)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.panel{border:1px solid var(--border);border-radius:14px;padding:14px 16px;background:var(--surface)}
+.panel h3{margin:0 0 4px}.panel p{font-size:12.5px}
+.panel .n{font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--accent)}
+.panel.me{background:var(--accent-bg);border-color:#c7d2fe}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ol.steps{margin-left:18px}ol.steps li{margin:5px 0;color:var(--text-2)}ol.steps b{color:var(--text-1)}
+.score{display:flex;gap:4px}.score i{width:10px;height:10px;border-radius:2px;background:#dfe5ef;display:inline-block}.score i.on{background:var(--c)}
+.foot{font-size:11.5px;color:var(--text-3);line-height:1.8}.foot li{margin-left:18px}.foot a{color:var(--accent)}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.verdicts,.two,.three{grid-template-columns:minmax(0,1fr)}table{display:block;overflow-x:auto}}
+</style>
+<style id="tb-theme">
+/* TB 공동연구 문서 테마 v4 (Pretendard) · 2026-11-13 · 09_도구/sync_theme.py 가 관리함 (직접 수정하지 말 것) */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+:root{
+ --tb-font:'Pretendard Variable',Pretendard,'Malgun Gothic','Apple SD Gothic Neo',system-ui,sans-serif;
+ --ink:#1c2940!important;--ink-1:#1c2940!important;--text:#1c2940!important;--navy:#1c2940!important;--brand-dark:#1c2940!important;
+ --muted:#53627a!important;--mute:#53627a!important;--sub:#53627a!important;--slate:#6c7890!important;
+ --line:#dfe5ef!important;--line-dark:#cbd5e3!important;
+ --bg:#f5f7fb!important;--canvas:#f5f7fb!important;--paper:#fff!important;--surface:#fff!important;--panel:#fff!important;
+ --blue:#365ee8!important;--brand:#365ee8!important;--accent:#365ee8!important;
+ --blue2:#edf2ff!important;--blue-soft:#edf2ff!important;--brand-soft:#edf2ff!important;--tint:#edf2ff!important;
+ --green:#177749!important;--green2:#edf8f1!important;--green-soft:#edf8f1!important;
+ --amber:#b45309!important;--amber2:#fffbeb!important;--orange:#b45309!important;--orange-soft:#fffbeb!important;--warn:#b45309!important;--warn-soft:#fffbeb!important;
+ --red:#b91c1c!important;--red2:#fef2f2!important;--danger:#b91c1c!important;--danger-soft:#fef2f2!important;
+ --grey2:#f0f3f9!important;--slate-soft:#f0f3f9!important
+}
+html,body{background:#f5f7fb!important}
+html{zoom:1.12}  /* 글씨 크기 확대 (2026-11-13) */
+body{font-family:var(--tb-font)!important;color:#1c2940!important;-webkit-font-smoothing:antialiased}
+body *:not(code,pre,kbd,samp,.mono,svg *){font-family:var(--tb-font)!important}
+body h1{font-weight:800!important;letter-spacing:-.035em!important;line-height:1.35!important;color:#1c2940!important}
+body h2{font-weight:750!important;letter-spacing:-.03em!important;line-height:1.45!important}
+body h3{font-weight:700!important}
+body :is(.big){font-weight:700!important;letter-spacing:-.03em!important;line-height:1.55!important}
+body :is(.kpi .n,.no,.num){font-weight:800!important;letter-spacing:-.03em!important}
+body .no{color:#cbd5e3!important}
+a{color:#365ee8}
+table th{background:#f0f3f9;color:#53627a}
+:focus-visible{outline:3px solid #93adff;outline-offset:3px}
+</style>
+<style>
+.flow-note{font-size:11.5px;color:var(--text-3)}
+.conv{font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1.6;margin-top:12px;background:var(--accent-bg);border:1px solid #c7d2fe;border-radius:12px;padding:12px 16px;color:#1c2940}
+.conv em{font-style:normal;color:var(--accent)}
+.qa dt{font-weight:800;margin-top:12px}.qa dd{color:var(--text-2);margin-left:0;padding-left:14px;border-left:3px solid var(--border)}
+.verdict{margin-top:8px;font-size:12.5px;font-weight:700;color:var(--text-1)}
+.v ul{margin:6px 0 0 16px;font-size:12.5px;color:var(--text-2)}
+</style>
+</head>
+<body>
+<main class="page">
+
+<section class="card">
+ <span class="eyebrow">RESEARCH · 인허가 적합성 검토 · 2026-12-03</span>
+ <h1>현재 국내 데이터로 인허가용 모델을 개발할 수 있는지 검토</h1>
+ <p class="lead">가장 빠르게 확보할 수 있는 국내 데이터(협회 흉부 X-ray 판독코드 집계: 결핵 관련 14개 코드 4,835건, 그 외 7,872,235건)를 식약처 민원 회신(2026.11.17), 임상시험 교육(11.11) 요건, 국내외 연구 규모와 대조하여 인허가까지 갈 수 있는 모델 범위와 조건을 정리함.</p>
+ <div class="badges"><span class="badge">결핵 관련 판독 4,835건</span><span class="badge">그 외 7,872,235건</span><span class="badge">판독코드 기준 집계 · 단위 미확인</span><span class="badge">식약처 회신: 임상 평가자료 제출 대상</span><span class="badge">참조표준: 전문가 합의 (유형 ③)</span></div>
+ <div class="concl"><b class="h">검토 결론</b><ol>
+  <li><b>결핵 시사 소견 중심의 이상소견 검출 모델은 인허가용으로 개발할 수 있음 (조건부).</b> 4,835건은 국내 결핵 특화 연구의 학습 양성 규모(3,824~6,768)와 같은 구간이고, 음성 후보는 충분함. 협회 데이터는 학습에만 쓰고, 성능 입증은 지정 임상시험기관의 독립 데이터로 하는 구조가 전제임.</li>
+  <li><b>협회 데이터만으로 허가를 받는 경로는 없음.</b> 식약처 회신상 이상소견 검출 · 결핵 관련 출력 모두 임상시험 등 평가자료 제출 대상이며, 익명화된 단일 출처 데이터는 출처 · 무결성 · 대표성 입증이 어려워 임상시험 자료로 쓰기 어려움.</li>
+  <li><b>이상소견 11종 전체는 현재 데이터로 바로 착수하기 어려움.</b> 14개 코드는 결핵 관련 코드뿐이라 무기폐 · 기흉 · 심비대 · 기복증 등 결핵 외 소견의 학습 라벨 규모가 확인되지 않음. ‘그 외’ 787만 건의 코드별 구성을 받아야 판단할 수 있음.</li>
+  <li><b>미생물 확진 기준 활동성 결핵 선별은 인허가 대상에서 제외함.</b> 확진 연결 약 400건은 학습과 시험을 함께 감당하지 못하며, 후속 연구용(RUO) 과제로 둠.</li>
+ </ol></div>
+</section>
+
+<section class="kpis">
+ <div class="kpi" style="--c:var(--accent)"><span>학습용 결핵 관련 판독</span><b>4,835건</b><p>국내 결핵 특화 연구(3,824~6,768)와 같은 구간</p></div>
+ <div class="kpi" style="--c:var(--green)"><span>음성 · 대조군 후보</span><b>787만 건</b><p>정상 · 타 소견 구성은 미확인</p></div>
+ <div class="kpi" style="--c:var(--amber)"><span>결핵 외 소견 라벨</span><b>미확인</b><p>11종 중 결핵 외 소견의 코드별 건수 없음</p></div>
+ <div class="kpi" style="--c:var(--red)"><span>임상시험 시험 양성 (소견당 예시)</span><b>108건+</b><p>기대 민감도 90% · 성공기준 80% · 검정력 80%</p></div>
+</section>
+
+<section class="card">
+ <h2><span class="no">01</span>인허가 경로와 데이터의 역할<small>식약처 회신(11.17) · 임상시험 교육(11.11) 기준</small></h2>
+ <div class="fig"><div class="t">Fig 1 · 현재 데이터로 가능한 인허가 경로</div><svg viewBox="0 0 790 200" role="img" aria-label="인허가 경로 흐름도"><rect x="10" y="30" width="132" height="84" rx="10" fill="#edf2ff" stroke="#365ee8" stroke-width="1.5"/><text x="76.0" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#1c2940">협회 데이터</text><text x="76.0" y="74" text-anchor="middle" font-size="11.5" fill="#6c7890">판독코드 4,835건</text><text x="76.0" y="90" text-anchor="middle" font-size="11.5" fill="#6c7890">그 외 787만 건</text><rect x="167" y="30" width="132" height="84" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/><text x="233.0" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#1c2940">재판독 · 레이블</text><text x="233.0" y="74" text-anchor="middle" font-size="11.5" fill="#6c7890">소견별 라벨 신규 작성</text><text x="233.0" y="90" text-anchor="middle" font-size="11.5" fill="#6c7890">판독코드는 후보 추출용</text><rect x="324" y="30" width="132" height="84" rx="10" fill="#edf2ff" stroke="#365ee8" stroke-width="1.5"/><text x="390.0" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#1c2940">모델 개발 · 동결</text><text x="390.0" y="74" text-anchor="middle" font-size="11.5" fill="#6c7890">협회 데이터로 학습</text><text x="390.0" y="90" text-anchor="middle" font-size="11.5" fill="#6c7890">내부 검증은 참고용</text><rect x="481" y="30" width="132" height="84" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/><text x="547.0" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#1c2940">허가용 임상시험</text><text x="547.0" y="74" text-anchor="middle" font-size="11.5" fill="#6c7890">지정 임상시험기관 주관</text><text x="547.0" y="90" text-anchor="middle" font-size="11.5" fill="#6c7890">독립 데이터 · 전문가 합의</text><rect x="638" y="30" width="132" height="84" rx="10" fill="#edf8f1" stroke="#177749" stroke-width="1.5"/><text x="704.0" y="54" text-anchor="middle" font-size="13" font-weight="800" fill="#1c2940">식약처 허가</text><text x="704.0" y="74" text-anchor="middle" font-size="11.5" fill="#6c7890">임상 평가자료 제출</text><text x="704.0" y="90" text-anchor="middle" font-size="11.5" fill="#6c7890">(11.17 회신)</text><line x1="142" y1="72" x2="161" y2="72" stroke="#1c2940" stroke-width="1.5"/><path d="M159,67 L167,72 L159,77" fill="#1c2940"/><line x1="299" y1="72" x2="318" y2="72" stroke="#1c2940" stroke-width="1.5"/><path d="M316,67 L324,72 L316,77" fill="#1c2940"/><line x1="456" y1="72" x2="475" y2="72" stroke="#1c2940" stroke-width="1.5"/><path d="M473,67 L481,72 L473,77" fill="#1c2940"/><line x1="613" y1="72" x2="632" y2="72" stroke="#1c2940" stroke-width="1.5"/><path d="M630,67 L638,72 L630,77" fill="#1c2940"/><line x1="76.0" y1="114" x2="76.0" y2="140" stroke="#b45309" stroke-dasharray="3 3"/><text x="10" y="154" text-anchor="start" font-size="11" font-weight="700" fill="#b45309">① 코드 · 환자 단위 건수, 영상–코드 연결</text><line x1="233.0" y1="114" x2="233.0" y2="160" stroke="#b45309" stroke-dasharray="3 3"/><text x="233.0" y="174" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">② 파일럿 재판독 일치도</text><line x1="547.0" y1="114" x2="547.0" y2="140" stroke="#b91c1c" stroke-dasharray="3 3"/><text x="770" y="154" text-anchor="end" font-size="11" font-weight="700" fill="#b91c1c">③ 임상기관 섭외 · 시험 양성 확보</text><text x="10" y="196" font-size="11.5" fill="#6c7890">학습(협회) 데이터와 성능 입증(임상시험기관) 데이터를 분리하는 구조 · 협회 데이터는 허가용 성능 근거로 쓰지 않음</text></svg>
+ <p class="cap"><b>해석:</b> 협회 데이터는 학습 데이터 역할을 하고, 허가 성능은 지정 임상시험기관이 독립적으로 수집한 데이터와 전문가 합의 참조표준으로 입증함. 경로상 확인 지점 세 곳(주황 · 빨강) 중 임상시험 단계가 일정과 성공 여부를 가장 크게 좌우함.</p></div>
+ <div class="three" style="margin-top:12px">
+  <div class="panel"><h3>사실</h3><p>14개 결핵 관련 코드 4,835건, 그 외 7,872,235건 (판독코드 기준, 건수 단위 · 환자 중복 미확인). 익명화 DICOM은 판독코드 · 연령 · 성별 · 장비 정보가 없음.</p></div>
+  <div class="panel"><h3>규제 요건</h3><p>이상소견 검출(11종 명시 · ‘이상소견’ 포괄)과 ‘결핵’ 출력 모두 임상시험 등 평가자료 제출 대상. 법정 최소 성능 기준은 없고 유사 기허가 제품 · 문헌 · 기준규격을 참고함.</p></div>
+  <div class="panel me"><h3>검토 결과</h3><p>학습 데이터로는 결핵 시사 소견 검출에 쓸 만한 규모임. 허가 가능성은 데이터 규모보다 <b>재판독 라벨 품질</b>과 <b>임상시험 데이터 확보</b>에 달림.</p></div>
+ </div>
+</section>
+
+<section class="card">
+ <h2><span class="no">02</span>인허가 요건별 현황<small>결핵 시사 소견 검출 모델 기준</small></h2>
+ <table>
+  <thead><tr><th style="width:150px">요건</th><th>근거</th><th>협회 데이터 현황</th><th style="width:96px">판정</th><th>보완 방법</th></tr></thead>
+  <tbody>
+   <tr><td class="k">임상 평가자료</td><td>식약처 회신 11.17 (규정 제25조제1항제4호)</td><td>협회 데이터는 수집기관이 지정 임상시험기관이 아니며 익명화로 출처 검증이 제한됨</td><td><span class="st no">미충족</span></td><td>지정 임상시험기관 주관 임상시험 (후향적 설계 포함 검토)</td></tr>
+   <tr><td class="k">학습 양성 규모</td><td>국내외 결핵 AI 연구 비교</td><td>4,835건. 환자 단위 중복 · 코드 중복 미확인</td><td><span class="st ok">충족 구간</span></td><td>코드 · 영상 · 환자 단위 건수 확인</td></tr>
+   <tr><td class="k">음성 · 대조군</td><td>위양성 억제 학습</td><td>787만 건. 정상 판독 비율 미확인</td><td><span class="st ok">충족 예상</span></td><td>정상 · 타 소견 코드별 집계</td></tr>
+   <tr><td class="k">소견별 라벨</td><td>교육 11.11: 소견별 양성 · 음성 각각 확보</td><td>판독코드는 질환 단위이고 소견 단위가 아님. 위치 정보 없음</td><td><span class="st warn">재작성 필요</span></td><td>판정기준서(11.25)에 따른 복수 전문의 재판독</td></tr>
+   <tr><td class="k">결핵 외 소견</td><td>11종 사용목적 시</td><td>무기폐 · 기흉 · 심비대 · 기복증 등 해당 코드 건수 없음</td><td><span class="st grey">미확인</span></td><td>‘그 외’ 코드 구성 요청 후 범위 결정</td></tr>
+   <tr><td class="k">참조표준</td><td>식약처 유형 ③ 전문가 합의</td><td>학습 라벨과 별도로 임상시험에서 새로 구축</td><td><span class="st warn">설계 필요</span></td><td>2인 독립 판독 + 불일치 시 3번째 판독, 개발 · 평가 판독자 분리</td></tr>
+   <tr><td class="k">독립성</td><td>교육 11.11</td><td>협회 데이터를 시험에 쓰면 환자 중복 점검이 어려움</td><td><span class="st ok">구조상 충족</span></td><td>시험 데이터는 임상시험기관 데이터만 사용</td></tr>
+   <tr><td class="k">대표성 · 하위군</td><td>교육 11.11, 학습 데이터 기술</td><td>연령 · 성별 · 장비 · PA/AP 정보 없음</td><td><span class="st warn">보완 필요</span></td><td>연령대 · 성별 · 장비 유지 익명화 프로파일 요청</td></tr>
+   <tr><td class="k">영상–라벨 연결</td><td>데이터 반입 전제</td><td>판독코드가 DICOM에 없고 원본 매핑 키 없음</td><td><span class="st no">미충족</span></td><td>연구용 ID 기준 연결표 제공 요청</td></tr>
+  </tbody>
+ </table>
+ <p class="cap">판정은 본 검토의 상대 평가임. 학습 규모는 충족 구간이나, 영상–라벨 연결과 임상 평가자료는 현재 미충족이며 둘 다 착수 전에 해소해야 함.</p>
+</section>
+
+<section class="card">
+ <h2><span class="no">03</span>정량 검토<small>직접 계산 · 가정은 설명용</small></h2>
+ <div class="fig"><div class="t">Fig 2 · 4,835건에서 실제 학습에 쓸 결핵 시사 양성 규모 (시나리오)</div><svg viewBox="0 0 790 270" role="img" aria-label="학습용 양성 규모 시나리오"><line x1="150.0" y1="26" x2="150.0" y2="202" stroke="#dfe5ef"/><text x="150.0" y="218" text-anchor="middle" font-size="11" fill="#6c7890">0</text><line x1="237.1" y1="26" x2="237.1" y2="202" stroke="#dfe5ef"/><text x="237.1" y="218" text-anchor="middle" font-size="11" fill="#6c7890">1,000</text><line x1="324.3" y1="26" x2="324.3" y2="202" stroke="#dfe5ef"/><text x="324.3" y="218" text-anchor="middle" font-size="11" fill="#6c7890">2,000</text><line x1="411.4" y1="26" x2="411.4" y2="202" stroke="#dfe5ef"/><text x="411.4" y="218" text-anchor="middle" font-size="11" fill="#6c7890">3,000</text><line x1="498.6" y1="26" x2="498.6" y2="202" stroke="#dfe5ef"/><text x="498.6" y="218" text-anchor="middle" font-size="11" fill="#6c7890">4,000</text><line x1="585.7" y1="26" x2="585.7" y2="202" stroke="#dfe5ef"/><text x="585.7" y="218" text-anchor="middle" font-size="11" fill="#6c7890">5,000</text><line x1="672.9" y1="26" x2="672.9" y2="202" stroke="#dfe5ef"/><text x="672.9" y="218" text-anchor="middle" font-size="11" fill="#6c7890">6,000</text><line x1="760.0" y1="26" x2="760.0" y2="202" stroke="#dfe5ef"/><text x="760.0" y="218" text-anchor="middle" font-size="11" fill="#6c7890">7,000</text><text x="140" y="55" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">중복 없음 (100%)</text><rect x="150" y="44" width="252.8" height="18" rx="3" fill="#365ee8" opacity=".85"/><line x1="318.5" y1="53" x2="487.1" y2="53" stroke="#1c2940" stroke-width="1.5"/><line x1="318.5" y1="47" x2="318.5" y2="59" stroke="#1c2940" stroke-width="1.5"/><line x1="487.1" y1="47" x2="487.1" y2="59" stroke="#1c2940" stroke-width="1.5"/><text x="493.1" y="57" font-size="11.5" font-weight="700" fill="#1c2940">2,901 (1,934~3,868)</text><text x="140" y="97" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">고유 70%</text><rect x="150" y="86" width="177.0" height="18" rx="3" fill="#365ee8" opacity=".85"/><line x1="268.0" y1="95" x2="385.9" y2="95" stroke="#1c2940" stroke-width="1.5"/><line x1="268.0" y1="89" x2="268.0" y2="101" stroke="#1c2940" stroke-width="1.5"/><line x1="385.9" y1="89" x2="385.9" y2="101" stroke="#1c2940" stroke-width="1.5"/><text x="391.9" y="99" font-size="11.5" font-weight="700" fill="#1c2940">2,031 (1,354~2,708)</text><text x="140" y="139" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">고유 50%</text><rect x="150" y="128" width="126.4" height="18" rx="3" fill="#b45309" opacity=".85"/><line x1="234.3" y1="137" x2="318.5" y2="137" stroke="#1c2940" stroke-width="1.5"/><line x1="234.3" y1="131" x2="234.3" y2="143" stroke="#1c2940" stroke-width="1.5"/><line x1="318.5" y1="131" x2="318.5" y2="143" stroke="#1c2940" stroke-width="1.5"/><text x="324.5" y="141" font-size="11.5" font-weight="700" fill="#1c2940">1,450 (967~1,934)</text><text x="140" y="181" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">고유 30%</text><rect x="150" y="170" width="75.8" height="18" rx="3" fill="#b45309" opacity=".85"/><line x1="200.6" y1="179" x2="251.1" y2="179" stroke="#1c2940" stroke-width="1.5"/><line x1="200.6" y1="173" x2="200.6" y2="185" stroke="#1c2940" stroke-width="1.5"/><line x1="251.1" y1="173" x2="251.1" y2="185" stroke="#1c2940" stroke-width="1.5"/><text x="257.1" y="183" font-size="11.5" font-weight="700" fill="#1c2940">870 (580~1,160)</text><line x1="280.7" y1="20" x2="280.7" y2="202" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="483.2" y1="20" x2="483.2" y2="202" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="739.8" y1="20" x2="739.8" y2="202" stroke="#177749" stroke-width="1.5" stroke-dasharray="5 4"/><text x="284.7" y="252" font-size="11" font-weight="700" fill="#b45309">┆ 내부 착수 기준안 1,500</text><text x="487.2" y="252" font-size="11" font-weight="700" fill="#b91c1c">┆ Choi 2023 3,824</text><text x="735.8" y="252" text-anchor="end" font-size="11" font-weight="700" fill="#177749">Hwang 2019 6,768 ┆</text><text x="150" y="270" font-size="11" fill="#6c7890">막대 = 재판독 확정률 60% 가정, 가로선 = 40~80% 범위 (설명용 가정). 학습 · 튜닝용 85% 배분 전 수치</text></svg>
+ <p class="cap"><b>해석:</b> 코드 중복이 없고 재판독 확정률이 60%면 학습 양성은 약 2,900건으로 Choi 2023(외부 성능 저하)보다 적음. 고유 비율이 50% 아래로 내려가면 내부 착수 기준안(1,500)에 근접하므로, 환자 단위 건수 확인이 착수 판단의 첫 조건임. 확정률 · 고유 비율은 미확인이며 설명용 가정임.</p></div>
+
+ <div class="two" style="margin-top:12px">
+  <div>
+   <h3>소견별 학습 양성 추정 방식</h3>
+   <p style="font-size:12.5px">결핵 시사 양성 안에서 소견별 비율(경화 · 공동 · 결절 · 흉수 등)은 미확인임. 소견당 학습 양성 목표를 정하면 필요한 소견 비율이 역산됨.</p>
+   <table style="margin-top:8px">
+    <thead><tr><th>학습 양성 (확정)</th><th style="text-align:right">소견당 500건</th><th style="text-align:right">소견당 1,000건</th></tr></thead>
+    <tbody>
+     <tr><td class="k">2,901 (중복 없음 · 60%)</td><td class="n">17%</td><td class="n">34%</td></tr>
+     <tr><td class="k">2,031 (고유 70% · 60%)</td><td class="n">25%</td><td class="n">49%</td></tr>
+     <tr><td class="k">1,450 (고유 50% · 60%)</td><td class="n">34%</td><td class="n">69%</td></tr>
+    </tbody>
+   </table>
+   <p class="cap">표의 비율 이상으로 해당 소견이 나타나야 목표 건수를 채움. 경화 · 결절은 충족 가능성이 높고, 공동 · 좁쌀결절 · 흉수는 부족할 가능성이 있음(추정). 소견당 목표 건수는 설명용 값임.</p>
+  </div>
+  <div>
+   <h3>임상시험 소견별 시험 양성 표본수</h3>
+   <table>
+    <thead><tr><th>기대 민감도</th><th>성공기준 (하한)</th><th style="text-align:right">검정력 80%</th><th style="text-align:right">검정력 90%</th></tr></thead>
+    <tbody>
+     <tr><td class="k">90%</td><td>80% 초과</td><td class="n">108</td><td class="n">137</td></tr>
+     <tr><td class="k">85%</td><td>75% 초과</td><td class="n">133</td><td class="n">171</td></tr>
+     <tr><td class="k">80%</td><td>70% 초과</td><td class="n">153</td><td class="n">200</td></tr>
+     <tr><td class="k">95%</td><td>90% 초과</td><td class="n">239</td><td class="n">301</td></tr>
+     <tr><td class="k">90%</td><td>85% 초과</td><td class="n">363</td><td class="n">471</td></tr>
+    </tbody>
+   </table>
+   <p class="cap">단측 유의수준 2.5%, 정규근사(90%/80% 조합은 정확 이항 계산 107건으로 일치). 특이도도 음성 표본으로 같은 방식으로 산정함. 주요 평가변수를 소견마다 두면 소견 수만큼 양성 표본이 필요함.</p>
+  </div>
+ </div>
+
+ <div class="fig"><div class="t">Fig 3 · 임상시험 양성 수에 따른 민감도 95% 하한</div><svg viewBox="0 0 790 262" role="img" aria-label="시험 양성 수에 따른 민감도 95% 하한"><line x1="70" y1="220.0" x2="760" y2="220.0" stroke="#dfe5ef"/><text x="62" y="224.0" text-anchor="end" font-size="11" fill="#6c7890">74%</text><line x1="70" y1="170.0" x2="760" y2="170.0" stroke="#dfe5ef"/><text x="62" y="174.0" text-anchor="end" font-size="11" fill="#6c7890">78%</text><line x1="70" y1="120.0" x2="760" y2="120.0" stroke="#dfe5ef"/><text x="62" y="124.0" text-anchor="end" font-size="11" fill="#6c7890">82%</text><line x1="70" y1="70.0" x2="760" y2="70.0" stroke="#dfe5ef"/><text x="62" y="74.0" text-anchor="end" font-size="11" fill="#6c7890">86%</text><line x1="70" y1="20.0" x2="760" y2="20.0" stroke="#dfe5ef"/><text x="62" y="24.0" text-anchor="end" font-size="11" fill="#6c7890">90%</text><text x="70.0" y="238" text-anchor="middle" font-size="11" fill="#6c7890">0</text><text x="208.0" y="238" text-anchor="middle" font-size="11" fill="#6c7890">200</text><text x="346.0" y="238" text-anchor="middle" font-size="11" fill="#6c7890">400</text><text x="484.0" y="238" text-anchor="middle" font-size="11" fill="#6c7890">600</text><text x="622.0" y="238" text-anchor="middle" font-size="11" fill="#6c7890">800</text><text x="760.0" y="238" text-anchor="middle" font-size="11" fill="#6c7890">1000</text><text x="415.0" y="256" text-anchor="middle" font-size="11" fill="#6c7890">임상시험 양성 증례 수 (소견별 · 주요 평가변수별)</text><polyline points="90.7,215.3 97.6,183.2 104.5,162.0 111.4,146.9 118.3,135.4 125.2,126.4 132.1,119.1 139.0,113.0 145.9,107.8 152.8,103.4 159.7,99.5 166.6,96.1 173.5,93.0 180.4,90.3 187.3,87.9 194.2,85.7 201.1,83.6 208.0,81.8 214.9,80.0 221.8,78.5 228.7,77.0 235.6,75.6 242.5,74.3 249.4,73.1 256.3,72.0 263.2,70.9 270.1,69.9 277.0,69.0 283.9,68.1 290.8,67.2 297.7,66.4 304.6,65.6 311.5,64.9 318.4,64.2 325.3,63.5 332.2,62.9 339.1,62.2 346.0,61.6 352.9,61.1 359.8,60.5 366.7,60.0 373.6,59.5 380.5,59.0 387.4,58.5 394.3,58.1 401.2,57.6 408.1,57.2 415.0,56.8 421.9,56.4 428.8,56.0 435.7,55.6 442.6,55.2 449.5,54.9 456.4,54.5 463.3,54.2 470.2,53.9 477.1,53.6 484.0,53.3 490.9,53.0 497.8,52.7 504.7,52.4 511.6,52.1 518.5,51.8 525.4,51.6 532.3,51.3 539.2,51.1 546.1,50.8 553.0,50.6 559.9,50.3 566.8,50.1 573.7,49.9 580.6,49.7 587.5,49.4 594.4,49.2 601.3,49.0 608.2,48.8 615.1,48.6 622.0,48.4 628.9,48.2 635.8,48.0 642.7,47.9 649.6,47.7 656.5,47.5 663.4,47.3 670.3,47.2 677.2,47.0 684.1,46.8 691.0,46.7 697.9,46.5 704.8,46.4 711.7,46.2 718.6,46.0 725.5,45.9 732.4,45.8 739.3,45.6 746.2,45.5 753.1,45.3 760.0,45.2" fill="none" stroke="#365ee8" stroke-width="2.5"/><line x1="70" y1="145.0" x2="760" y2="145.0" stroke="#1c2940" stroke-dasharray="6 4"/><text x="760" y="139.0" text-anchor="end" font-size="11.5" font-weight="700" fill="#1c2940">성공기준 예시: 민감도 하한 80% 초과</text><circle cx="144.5" cy="108.8" r="6" fill="#b91c1c"/><text x="153.5" y="126.8" font-size="12" font-weight="700" fill="#b91c1c">108건 → 82.9%</text><circle cx="208.0" cy="81.8" r="6" fill="#b45309"/><text x="217.0" y="99.8" font-size="12" font-weight="700" fill="#b45309">200건 → 85.1%</text><circle cx="346.0" cy="61.6" r="6" fill="#177749"/><text x="355.0" y="79.6" font-size="12" font-weight="700" fill="#177749">400건 → 86.7%</text><text x="76" y="32" font-size="11" fill="#6c7890">관측 민감도 90% 가정 · Wilson 95% 하한</text></svg>
+ <p class="cap"><b>해석:</b> 관측 민감도가 90%일 때 시험 양성 108건이면 하한 82.9%로 80% 성공기준을 넘음. 다만 학습(협회 검진 영상)과 시험(병원 영상)의 특성 차이로 관측 성능이 떨어질 수 있어, 사전 성능평가 결과로 기대 성능을 보수적으로 잡고 표본을 늘리는 설계가 필요함.</p></div>
+</section>
+
+<section class="card">
+ <h2><span class="no">04</span>사용목적별 인허가 가능성<small>현재 국내 데이터 기준</small></h2>
+ <table>
+  <thead><tr><th style="width:230px">사용목적 (모델 범위)</th><th>학습 데이터</th><th>참조표준 · 임상</th><th style="width:90px">데이터 충족</th><th style="width:110px">판정</th></tr></thead>
+  <tbody>
+   <tr class="me"><td class="k">A. 결핵 시사 소견 중심 이상소견 검출<small>경화 · 공동 · 결절 · 흉수 등 N종, 소견별 점수 · 위치</small></td><td>14개 코드 영상 재판독으로 소견 라벨 작성 + 정상 대조군. 결핵 외 원인의 같은 소견(폐렴 경화 · 폐암 결절 등)은 ‘그 외’에서 추가 추출 필요</td><td>전문가 합의(유형 ③). 임상시험 필요</td><td><div class="score" style="--c:var(--green)"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></td><td><span class="st ok">조건부 가능</span></td></tr>
+   <tr><td class="k">B. 이상소견 11종 전체<small>11.04 질의 사용목적 (무기폐 · 기흉 · 심비대 · 기복증 등 포함)</small></td><td>결핵 외 소견 코드 건수 미확인. 14개 코드로는 학습 불가</td><td>전문가 합의 · 임상시험. 소견 수만큼 시험 양성 필요</td><td><div class="score" style="--c:var(--amber)"><i class="on"></i><i></i><i></i><i></i></div></td><td><span class="st warn">코드 구성 확인 후</span></td></tr>
+   <tr><td class="k">C. 결핵 시사 영상소견 분류 출력<small>“결핵을 시사하는 영상소견 검출”</small></td><td>A와 같은 재판독 데이터로 A–D 분류 학습 가능</td><td>임상시험 필요. ‘결핵’ 표현에 영상 참조표준만 인정되는지 미확인</td><td><div class="score" style="--c:var(--amber)"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></td><td><span class="st warn">사전상담 후</span></td></tr>
+   <tr><td class="k">D. 활동성 결핵 선별 (미생물 확진 기준)<small>WHO TPP 대응</small></td><td>확진 연결 약 400건뿐</td><td>표준검사(미생물) 참조표준 필요, 전문가 판독으로 대체 불가</td><td><div class="score" style="--c:var(--red)"><i class="on"></i><i></i><i></i><i></i></div></td><td><span class="st no">현재 어려움</span></td></tr>
+  </tbody>
+ </table>
+ <p class="cap">데이터 충족 막대는 학습 데이터 기준의 상대 평가임. A와 C는 같은 재판독 데이터를 쓰므로 한 번의 레이블링으로 A를 인허가하고 C를 후속 확장으로 둘 수 있음(판정기준서 11.25 설계와 같음).</p>
+</section>
+
+<section class="card">
+ <h2><span class="no">05</span>다관점 검토</h2>
+ <div class="verdicts">
+  <div class="v ok"><span class="st ok">임상의학</span><h3>결핵 시사 소견은 영상으로 정의할 수 있음</h3><ul><li>WHO · Fleischner 용어 기준으로 경화 · 공동 · 결절 등 소견 정의가 가능함 (판정기준서 v1)</li><li>검진 판독코드는 단일 판독이라 재판독 시 일부가 비결핵(C)이나 비활동성(B)으로 바뀔 수 있음</li><li>이전 영상 비교가 불가능해 활동성 판단은 소견 양상에 의존함</li></ul><p class="verdict">판정: 소견 검출은 임상적으로 정의 가능하나, ‘활동성’ 판단은 사용목적에서 제외하는 것이 적절함.</p></div>
+  <div class="v ok"><span class="st ok">연구방법론 · 통계</span><h3>학습 규모는 충족 구간, 성능 입증은 별도 표본</h3><ul><li>4,835건은 국내 결핵 특화 연구(3,824~6,768)와 같은 구간임</li><li>환자 단위 중복 비율에 따라 학습 양성이 1,000~3,900건으로 크게 달라짐</li><li>임상시험 시험 양성은 소견당 약 110~370건이 필요함 (설계값에 따라)</li></ul><p class="verdict">판정: 학습 데이터는 충분할 가능성이 높고, 성패는 임상시험 표본 확보에 있음.</p></div>
+  <div class="v warn"><span class="st warn">AI 개발</span><h3>결핵 코드 위주 학습은 편향 위험이 있음</h3><ul><li>경화 · 결절 양성을 결핵 코드에서만 뽑으면 폐렴 · 폐암 등 다른 원인의 같은 소견을 놓치거나 오분류할 수 있음</li><li>단일 출처 · 장비 정보 없음 → 병원 영상(임상시험)에서 성능 저하 위험 (교육 11.11에서 지적된 위험)</li><li>MONOCHROME1/2, 12/16비트 혼재 → 전처리 표준화 필요</li></ul><p class="verdict">판정: ‘그 외’ 코드에서 결핵 외 원인의 양성과 다장비 데이터를 추가해야 임상시험 성능을 기대할 수 있음.</p></div>
+  <div class="v ok"><span class="st ok">인허가 (RA)</span><h3>임상시험을 전제로 하면 진행 가능</h3><ul><li>면제 경로는 회신(11.17)으로 닫혔고, 임상시험 등 평가자료 제출이 필수임</li><li>학습 데이터는 출처 · 구성 기술 대상이며 시험 데이터와 분리하면 독립성 입증이 쉬움</li><li>목표 성능은 Lunit · VUNO · O-View AI 등 기허가 제품 허가 성능을 근거로 설정함</li></ul><p class="verdict">판정: 지정 임상시험기관 섭외와 사용목적 확정이 인허가 일정의 선행 조건임.</p></div>
+ </div>
+ <div class="fig"><div class="t">Fig 4 · 네 관점의 수렴</div><svg viewBox="0 0 790 230" role="img" aria-label="4관점 수렴 다이어그램"><rect x="10" y="12" width="300" height="42" rx="9" fill="#fff" stroke="#dfe5ef"/><text x="24" y="30" font-size="12.5" font-weight="800" fill="#1c2940">임상의학</text><text x="24" y="46" font-size="11.5" fill="#6c7890">결핵 시사 소견은 정의 가능</text><path d="M310,33 C400,33 400,115 450,115" fill="none" stroke="#365ee8" stroke-width="1.6"/><rect x="10" y="64" width="300" height="42" rx="9" fill="#fff" stroke="#dfe5ef"/><text x="24" y="82" font-size="12.5" font-weight="800" fill="#1c2940">연구방법론 · 통계</text><text x="24" y="98" font-size="11.5" fill="#6c7890">학습 규모 충족, 시험은 별도</text><path d="M310,85 C400,85 400,115 450,115" fill="none" stroke="#365ee8" stroke-width="1.6"/><rect x="10" y="116" width="300" height="42" rx="9" fill="#fff" stroke="#dfe5ef"/><text x="24" y="134" font-size="12.5" font-weight="800" fill="#1c2940">AI 개발</text><text x="24" y="150" font-size="11.5" fill="#6c7890">결핵 편향 학습 위험 관리 필요</text><path d="M310,137 C400,137 400,115 450,115" fill="none" stroke="#365ee8" stroke-width="1.6"/><rect x="10" y="168" width="300" height="42" rx="9" fill="#fff" stroke="#dfe5ef"/><text x="24" y="186" font-size="12.5" font-weight="800" fill="#1c2940">인허가 (RA)</text><text x="24" y="202" font-size="11.5" fill="#6c7890">임상시험 전제로 진행 가능</text><path d="M310,189 C400,189 400,115 450,115" fill="none" stroke="#365ee8" stroke-width="1.6"/><rect x="450" y="67" width="320" height="96" rx="12" fill="#1c2940"/><text x="610" y="101" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">결핵 시사 소견 검출 모델은</text><text x="610" y="121" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">협회 데이터 학습 + 별도 임상시험으로</text><text x="610" y="141" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">인허가 추진 가능 (조건부)</text></svg></div>
+ <div class="conv">네 관점 모두 <em>협회 데이터는 학습용</em>, <em>성능 입증은 별도 임상시험</em>이라는 같은 구조를 가리킴. 현재 국내 데이터로 인허가를 노릴 수 있는 범위는 <em>결핵 시사 소견 중심 이상소견 검출</em>임.</div>
+</section>
+
+<section class="card">
+ <h2><span class="no">06</span>제안<small>권고 1안 · 대안 · 비권고</small></h2>
+ <div class="three">
+  <div class="panel" style="background:#1c2940;border-color:#1c2940"><h3 style="color:#a5b4fc">권고 · 1안</h3><p style="color:#fff"><b>결핵 시사 소견 중심 N종 검출로 1차 인허가.</b> 14개 코드 4,835건 재판독 + ‘그 외’에서 정상과 결핵 외 원인의 같은 소견을 추출해 학습함. 임상시험은 지정기관 데이터로 소견별 주요 평가변수를 둠. 결핵 분류 출력(C)은 사전상담 결과에 따라 같은 시험에 추가하거나 후속 변경허가로 둠.</p></div>
+  <div class="panel"><h3>2안</h3><p><b>11종 전체 사용목적 유지.</b> ‘그 외’ 787만 건의 코드 구성을 확인해 결핵 외 소견(무기폐 · 기흉 · 심비대 등)의 건수가 충분할 때만 선택함. 소견 수만큼 레이블링 · 임상 표본이 늘어 일정 · 비용이 커짐.</p></div>
+  <div class="panel"><h3>비권고 · 3안</h3><p><b>협회 데이터로 성능 입증 후 허가 신청.</b> 회신(11.17)상 임상 평가자료가 필요하고, 익명화 단일 출처 데이터는 임상시험 자료로 인정받기 어려움. 활동성 결핵(미생물 기준)을 1차 사용목적으로 두는 것도 같은 이유로 비권고함.</p></div>
+ </div>
+ <div class="fig"><div class="t">Fig 5 · 1안 최단 경로 (2026.11 계획안 기준 정렬)</div><svg viewBox="0 0 790 250" role="img" aria-label="최단 경로 일정"><line x1="165.2" y1="10" x2="165.2" y2="214" stroke="#dfe5ef"/><text x="165.2" y="232" text-anchor="middle" font-size="11.5" fill="#6c7890">2027</text><line x1="467.6" y1="10" x2="467.6" y2="214" stroke="#dfe5ef"/><text x="467.6" y="232" text-anchor="middle" font-size="11.5" fill="#6c7890">2028</text><line x1="770.0" y1="10" x2="770.0" y2="214" stroke="#dfe5ef"/><text x="770.0" y="232" text-anchor="middle" font-size="11.5" fill="#6c7890">2029</text><text x="130" y="29" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">협회 데이터 확인</text><rect x="140.0" y="16" width="75.6" height="18" rx="4" fill="#b45309" opacity=".85"/><text x="130" y="62" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">파일럿 재판독</text><rect x="190.4" y="49" width="75.6" height="18" rx="4" fill="#b45309" opacity=".85"/><text x="130" y="95" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">레이블 구축</text><rect x="240.8" y="82" width="201.6" height="18" rx="4" fill="#365ee8" opacity=".85"/><text x="130" y="128" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">모델 개발 · 동결</text><rect x="291.2" y="115" width="226.8" height="18" rx="4" fill="#365ee8" opacity=".85"/><text x="130" y="161" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">임상기관 · 계획 승인</text><rect x="316.4" y="148" width="201.6" height="18" rx="4" fill="#b91c1c" opacity=".85"/><text x="130" y="194" text-anchor="end" font-size="12" font-weight="700" fill="#1c2940">임상시험 · 허가 신청</text><rect x="518.0" y="181" width="226.8" height="18" rx="4" fill="#b91c1c" opacity=".85"/><line x1="770.0" y1="6" x2="770.0" y2="214" stroke="#b91c1c" stroke-dasharray="4 3"/><text x="766.0" y="246" text-anchor="end" font-size="11" font-weight="700" fill="#b91c1c">계약 종료 2028.12.31</text></svg>
+ <p class="cap"><b>해석:</b> 협회 데이터 확인과 파일럿 재판독이 2027년 상반기에 끝나야 2028년 안에 임상시험과 허가 신청을 마칠 수 있음. 임상기관 섭외와 임상계획 승인은 모델 개발과 병행해야 하며, 늦어지면 계약 종료(2028.12.31)를 넘김.</p></div>
+</section>
+
+<section class="card">
+ <h2><span class="no">07</span>예상 질의와 답변</h2>
+ <dl class="qa">
+  <dt>Q1. 4,835건이면 학습 데이터로 충분한가?</dt><dd>결핵 특화 국내 연구의 양성 규모와 같은 구간이므로 결핵 시사 소견 검출에는 충분할 가능성이 높음. 다만 환자 단위 중복과 재판독 확정률에 따라 실제 양성은 줄어들며, 고유 환자 1,500명 미만이면 범위 확대를 협의할 것을 제안함.</dd>
+  <dt>Q2. 협회 데이터로 임상시험까지 할 수는 없는가?</dt><dd>임상시험은 지정 임상시험기관 주관이 원칙이고, 협회 데이터는 출처 · 무결성 · 대표성 입증이 어려움. 시험 데이터를 학습 데이터와 다른 기관에서 확보하면 독립성 입증도 쉬워지므로 분리 설계를 제안함.</dd>
+  <dt>Q3. ‘이상소견’으로 넓게 쓰면 임상이 쉬워지는가?</dt><dd>회신상 ‘이상소견’ 포괄 기재도 임상 평가자료 제출 대상임. 범위를 넓히면 소견별 학습 · 시험 표본만 늘어나므로, 데이터가 있는 소견으로 범위를 좁히는 것이 유리하다고 판단함.</dd>
+  <dt>Q4. 목표 성능은 어떻게 정하는가?</dt><dd>법정 최소 기준이 없으므로 기허가 제품(Lunit · VUNO 민감도 70~80% 이상 등)의 허가 성능과 문헌을 근거로 소견별 성공기준을 사전에 정함. 사전 성능평가(병원 영상 소규모 검증) 결과로 기대 성능을 보수적으로 잡을 것을 제안함.</dd>
+  <dt>Q5. 결핵 코드에서만 소견을 뽑으면 무엇이 문제인가?</dt><dd>모델이 ‘결핵형 경화’만 학습해 폐렴 · 폐암 등 다른 원인의 같은 소견에서 성능이 떨어질 수 있음. 임상시험은 실제 병원 집단에서 하므로 ‘그 외’ 코드에서 결핵 외 원인의 양성을 함께 학습해야 함.</dd>
+  <dt>Q6. 가장 먼저 해야 할 일은?</dt><dd>협회에 코드 · 영상 · 환자 단위 건수, ‘그 외’ 코드 구성, 영상–코드 연결표, 메타데이터 범위를 요청하고, 동시에 지정 임상시험기관 후보를 탐색하는 것임.</dd>
+ </dl>
+</section>
+
+<section class="card">
+ <h2><span class="no">08</span>확인 요청 사항</h2>
+ <table>
+  <thead><tr><th>대상</th><th>요청 · 확인 사항</th><th style="width:80px">구분</th></tr></thead>
+  <tbody>
+   <tr><td class="k">결핵협회</td><td>4,835건의 코드 · 영상 · 환자 단위 건수, 14개 코드별 건수</td><td><span class="st no">필수</span></td></tr>
+   <tr><td class="k">결핵협회</td><td>‘그 외’ 7,872,235건의 코드별 구성 (정상, 폐렴 · 종괴 · 흉수 · 기흉 · 심비대 등)</td><td><span class="st no">필수</span></td></tr>
+   <tr><td class="k">결핵협회</td><td>영상–판독코드 연결표(연구용 ID), 연령대 · 성별 · 장비 · PA/AP 유지 익명화 프로파일</td><td><span class="st no">필수</span></td></tr>
+   <tr><td class="k">결핵협회</td><td>파일럿 표본(결핵 관련 수백 건 + 정상 일부) 선제공, 레이블링 인력 분담</td><td><span class="st warn">권장</span></td></tr>
+   <tr><td class="k">식약처 · KHIDI</td><td>‘결핵을 시사하는 영상소견’ 출력에 전문가 합의 참조표준만으로 임상 평가가 가능한지, 후향적 임상시험 설계 인정 범위</td><td><span class="st no">필수</span></td></tr>
+   <tr><td class="k">임상시험기관</td><td>지정 임상시험기관 후보 탐색, 소견별 시험 양성 확보 가능 규모, DRB · 임상계획 일정</td><td><span class="st no">필수</span></td></tr>
+  </tbody>
+ </table>
+</section>
+
+<section class="card">
+ <div class="foot"><b>근거 및 가정</b>
+ <ol>
+  <li>협회 데이터: 2026.11 협회 회신(흉부 X-ray 판독코드 기준 집계 — 14개 코드 4,835건, 그 외 7,872,235건, 합계 7,877,070건). 건수 단위 · 중복 여부는 회신에 기재되지 않음.</li>
+  <li>식약처 민원 회신(2026.11.17, 국민신문고): 이상소견 검출 · ‘이상소견’ 포괄 기재 · ‘결핵’ 관련 출력 모두 임상시험 등 평가자료 제출 대상, 별도 최소 성능 기준 없음. 「디지털의료제품 허가 · 인증 · 신고 · 심사 및 평가 등에 관한 규정」 제25조제1항제4호 · 제2항제1호라목.</li>
+  <li>식약처 「인공지능 의료기기의 임상 유효성 평가 가이드라인」: 후향적 임상시험 설계, 참조표준 유형(명시적 기준 · 표준검사 · 전문가 합의) — 원문 조항은 본 문서에서 재확인하지 않음. 관련 보도: <a href="http://www.docdocdoc.co.kr/news/articleView.html?idxno=1050652" target="_blank" rel="noopener">청년의사</a>, <a href="https://www.biotimes.co.kr/news/articleView.html?idxno=25025" target="_blank" rel="noopener">바이오타임즈</a>.</li>
+  <li>임상시험 교육(2026.11.11): 지정 임상시험기관 주관 원칙, 내부 검증만으로 성능 입증 불가, 대표성 · 참조표준 · 독립성 요건, 학습 · 시험 데이터 특성 차이에 따른 목표 성능 미달 위험.</li>
+  <li>비교 연구: Hwang EJ et al., Clin Infect Dis 2019;69(5):739-747 (6,768). Choi YR et al., Tuberc Respir Dis 2023;86:226-233 (3,824, 외부 AUC 0.815 · 0.887). 기허가 제품 허가 성능: 대한영상의학회지 2024;85(4):693-704 Table 1.</li>
+  <li>판정기준서(2026.11.25, 내부 초안): 결핵 시사 소견 정의, A–D 분류, 2인 독립 판독 + 3번째 판독 조정.</li>
+  <li>통계: 임상시험 표본수는 단측 α 2.5% 정규근사(90%/80% 조합 정확 이항 107건 확인). 민감도 하한은 Wilson 95% 신뢰구간, 관측 민감도 90% 가정. 재판독 확정률(40~80%), 고유 환자 비율(30~100%), 소견당 목표 건수(500 · 1,000)는 설명용 가정임. 내부 착수 기준안 1,500명은 법정 기준이 아님.</li>
+  <li>일정: 2026.11 계획안(데이터 구축 · 레이블 2027, 모델 개발 2027.04–2028.03, 유효성 · 인허가 2028)에 맞춘 최단 경로 예시임.</li>
+ </ol></div>
+</section>
+
+</main>
+</body>
+</html>
