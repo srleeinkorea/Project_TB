@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>결핵 AI 리뷰 논문 목록 · TB 공동연구</title>
+<style>
+:root{--ink:#1c2940;--sub:#53627a;--mute:#6c7890;--line:#dfe5ef;--bg:#f5f7fb;--panel:#fff;--blue:#365ee8;--blue2:#edf2ff;--amber:#b45309;--amber2:#fffbeb;--green:#177749;--green2:#edf8f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,sans-serif;word-break:keep-all}
+.wrap{max-width:1120px;margin:0 auto;padding:44px 24px 72px}
+.eyebrow{font-size:12px;letter-spacing:.12em;color:var(--blue);font-weight:700}
+h1{font-size:34px;margin:8px 0 12px}
+.lead{font-size:16px;color:var(--sub);max-width:880px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:13px;color:var(--sub)}
+.meta b{color:var(--ink);margin-right:6px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+h2{font-size:22px;margin:0 0 6px}
+.card>p.desc{color:var(--sub);margin:0 0 12px;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);font-size:12px;font-weight:700}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.no{width:34px;font-weight:800;color:var(--blue)!important}
+td small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:4px;white-space:nowrap;margin-left:4px}
+.tag.blue{background:var(--blue2);color:var(--blue)}.tag.amber{background:var(--amber2);color:var(--amber)}.tag.green{background:var(--green2);color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.panel{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
+.panel.blue{background:var(--blue2);border-color:#d6defc}
+.panel h3{margin:0 0 6px;font-size:15px}
+.panel ul{margin:4px 0 0;padding-left:18px;font-size:14px}.panel li{margin:4px 0}
+.note{font-size:12.5px;color:var(--mute)}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}table{display:block;overflow-x:auto}h1{font-size:26px}}
+</style>
+<style id="tb-theme">
+/* TB 공동연구 문서 테마 v4 (Pretendard) · 2026-11-13 · 09_도구/sync_theme.py 가 관리함 (직접 수정하지 말 것) */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+:root{
+ --tb-font:'Pretendard Variable',Pretendard,'Malgun Gothic','Apple SD Gothic Neo',system-ui,sans-serif;
+ --ink:#1c2940!important;--ink-1:#1c2940!important;--text:#1c2940!important;--navy:#1c2940!important;--brand-dark:#1c2940!important;
+ --muted:#53627a!important;--mute:#53627a!important;--sub:#53627a!important;--slate:#6c7890!important;
+ --line:#dfe5ef!important;--line-dark:#cbd5e3!important;
+ --bg:#f5f7fb!important;--canvas:#f5f7fb!important;--paper:#fff!important;--surface:#fff!important;--panel:#fff!important;
+ --blue:#365ee8!important;--brand:#365ee8!important;--accent:#365ee8!important;
+ --blue2:#edf2ff!important;--blue-soft:#edf2ff!important;--brand-soft:#edf2ff!important;--tint:#edf2ff!important;
+ --green:#177749!important;--green2:#edf8f1!important;--green-soft:#edf8f1!important;
+ --amber:#b45309!important;--amber2:#fffbeb!important;--orange:#b45309!important;--orange-soft:#fffbeb!important;--warn:#b45309!important;--warn-soft:#fffbeb!important;
+ --red:#b91c1c!important;--red2:#fef2f2!important;--danger:#b91c1c!important;--danger-soft:#fef2f2!important;
+ --grey2:#f0f3f9!important;--slate-soft:#f0f3f9!important
+}
+html,body{background:#f5f7fb!important}
+html{zoom:1.12}  /* 글씨 크기 확대 (2026-11-13) */
+body{font-family:var(--tb-font)!important;color:#1c2940!important;-webkit-font-smoothing:antialiased}
+body *:not(code,pre,kbd,samp,.mono,svg *){font-family:var(--tb-font)!important}
+body h1{font-weight:800!important;letter-spacing:-.035em!important;line-height:1.35!important;color:#1c2940!important}
+body h2{font-weight:750!important;letter-spacing:-.03em!important;line-height:1.45!important}
+body h3{font-weight:700!important}
+body :is(.big){font-weight:700!important;letter-spacing:-.03em!important;line-height:1.55!important}
+body :is(.kpi .n,.no,.num){font-weight:800!important;letter-spacing:-.03em!important}
+body .no{color:#cbd5e3!important}
+a{color:#365ee8}
+table th{background:#f0f3f9;color:#53627a}
+:focus-visible{outline:3px solid #93adff;outline-offset:3px}
+</style>
+</head>
+<body>
+<style>
+.paper{border-top:1px solid var(--line);padding:18px 0 6px}
+.paper:first-of-type{border-top:0}
+.ptitle{display:flex;gap:12px;align-items:baseline}
+.ptitle .n{font-weight:800;color:var(--blue);font-size:18px;min-width:26px}
+.ptitle h3{margin:0;font-size:16px;line-height:1.5}
+.cite{font-size:13px;color:var(--sub);margin:4px 0 10px 38px}
+.cite a{margin-right:8px}
+dl.f{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;margin:0 0 8px 38px;font-size:14px}
+dl.f dt{font-weight:700;color:var(--sub);font-size:13px;padding-top:1px}
+dl.f dd{margin:0}
+dl.f dd ul{margin:0;padding-left:18px}dl.f dd li{margin:2px 0}
+dl.f dd.imp{background:var(--blue2);border-radius:8px;padding:8px 12px}
+table.cmp td,table.cmp th{text-align:center}table.cmp td:first-child,table.cmp th:first-child{text-align:left}
+td.hit{background:var(--green2);font-weight:700}
+@media(max-width:860px){dl.f{grid-template-columns:1fr;margin-left:0}.cite{margin-left:0}}
+</style>
+<div class="wrap">
+<div class="eyebrow">리서치 · 문헌 검토</div>
+<h1>결핵 진단 AI 리뷰 논문 목록</h1>
+<p class="lead">결핵 진단 AI 상용 제품의 기능과 임상 성능을 다룬 리뷰·메타분석·다제품 비교 평가 논문을 성격별로 정리함. 논문마다 연구 설계, 데이터, 대상 제품, 참조표준, 주요 결과, 한계, 본 과제에 대한 시사점을 기재함.</p>
+<div class="meta"><span><b>작성일</b>2026.12.09 (v2: 논문별 상세 내용 보강)</span><span><b>범위</b>흉부 X선(CXR) CAD 중심, 객담 도말 AI 1건 포함</span><span><b>확인 방법</b>원문 또는 초록(Europe PMC·PubMed) 기준</span></div>
+
+<div class="card">
+<h2>요약</h2>
+<div class="grid2">
+<div class="panel blue"><h3>먼저 읽을 문헌</h3><ul>
+<li>제품 기능·시장·도입 고려 사항: <b>#1 Qin 2021</b>, <b>#2 Geric 2023</b>, <b>#3 Hwang 2024</b></li>
+<li>상용 제품 임상 성능: <b>#5 Tavaziva 2022</b>, <b>#6 Han 2025</b>, <b>#8 Qin 2021</b>, <b>#10 Qin 2022</b></li>
+<li>연구 설계·편향 점검: <b>#13 Harris 2019</b>, <b>#16 Zhan 2022</b></li>
+</ul></div>
+<div class="panel"><h3>문헌에서 반복되는 결론</h3><ul>
+<li>주요 상용 제품의 민감도는 90% 내외로 높으나 특이도는 50~75% 범위임. WHO TPP 최소 요건(민감도 90%·특이도 70%) 충족 여부는 제품·버전·임계값·인구집단에 따라 달라짐</li>
+<li>같은 제품도 버전에 따라 성능이 크게 달라짐(CAD4TB v6→v7 AUC 0.823→0.903). 새 버전은 새 제품으로 보고 재평가해야 한다는 권고가 반복됨</li>
+<li>결핵 과거력, 60세 초과 고령, HIV 감염, 도말 음성, 촬영 장비에 따라 성능이 낮아짐</li>
+<li>개발 단계 성능(AUC 중앙값 0.88)이 임상 평가 성능(0.75)보다 유의하게 높아, 독립 외부 검증이 필수로 제시됨</li>
+<li>15세 미만 소아에서는 검증되지 않았으며, WHO도 소아 대상 CAD 사용은 아직 권고하지 않음</li>
+</ul></div>
+</div>
+</div>
+
+<div class="card">
+<h2>주요 상용 제품 성능 비교</h2>
+<p class="desc">각 문헌에 보고된 대표 수치임. 연구마다 인구집단·참조표준·임계값 설정 방식이 달라 직접 비교에는 한계가 있음. 녹색은 WHO TPP(민감도 90%에서 특이도 70% 이상)를 충족한 값임.</p>
+<table class="cmp">
+<tr><th>문헌 (설정)</th><th>CAD4TB</th><th>Lunit INSIGHT CXR</th><th>qXR</th><th>기타</th></tr>
+<tr><td>#5 Tavaziva 2022 · IPD 메타분석, 민감도 90%에서 특이도</td><td>v6 56.9%</td><td>v3.1 54.1%</td><td>v2 60.5%</td><td>–</td></tr>
+<tr><td>#6 Han 2025 · 메타분석, 통합 민감도/특이도</td><td>91% / 60%</td><td>90% / 63%</td><td>90% / 64%</td><td>JF CXR-1 86%/80%<br>InferRead 89%/59%</td></tr>
+<tr><td>#7 Hua 2023 · 인허가 제품 메타분석, 민감도/특이도</td><td>v3.07 91.7% / 37.1%</td><td>v3.1 85.3% / 64.6%</td><td>v2 94.4% / 69.2%</td><td>–</td></tr>
+<tr><td>#8 Qin 2021 · 방글라데시 23,954명, AUC</td><td>v7 0.903</td><td>v4.9.0 0.886</td><td>v3 0.908</td><td>InferRead 0.849<br>JF CXR-1 0.849</td></tr>
+<tr><td>#8 Qin 2021 · 민감도 90%에서 특이도</td><td class="hit">72.9%</td><td>TPP 미충족</td><td class="hit">74.3%</td><td>TPP 미충족</td></tr>
+<tr><td>#10 Qin 2022 · 민감도 90%에서 특이도</td><td class="hit">v7 72.8%</td><td>–</td><td class="hit">v3 74.2%</td><td>–</td></tr>
+<tr><td>#11 Gelaw 2023 · 이주민 검진, 미생물학적 기준 AUC</td><td>v6 0.71</td><td>v4.9.0 0.85</td><td>v2 0.75</td><td>–</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>A. 상용 제품의 기능·시장·도입 고려 사항</h2>
+<p class="desc">제품 기능, 입력·출력 형식, 인허가, 임계값 설정, 도입 경험을 다룬 문헌임.</p>
+
+<div class="paper">
+<div class="ptitle"><span class="n">1</span><h3>A new resource on artificial intelligence powered computer automated detection software products for tuberculosis programmes and implementers</h3></div>
+<div class="cite">Qin ZZ, Naheyan T, Ruhwald M, et al. Tuberculosis (Edinb) 2021;127:102049 · doi:10.1016/j.tube.2020.102049 <span class="tag blue">제품 기능</span></div>
+<dl class="f">
+<dt>유형</dt><dd>상용 CAD 제품 정보 자료(개발사 설문 기반)</dd>
+<dt>주요 내용</dt><dd><ul><li>결핵 검출용 상용 CAD 제품의 기능, 설치 절차, 운영 특성(온라인·오프라인 구동, 하드웨어 요건), 출력 형식(이상 점수, 히트맵, 판독 보고서)을 비교 정리함</li><li>FIND와 Stop TB Partnership이 운영하는 상용 제품 데이터베이스(<a href="https://www.ai4hlth.org" target="_blank" rel="noopener">ai4hlth.org</a>)의 바탕이 됨. 이 데이터베이스는 개발사 설문으로 정기 갱신됨</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">출력 형식(점수·히트맵·판정)과 구동 환경 항목은 본 과제 제품의 기능 사양을 정할 때 비교 기준으로 활용할 수 있음</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">2</span><h3>The rise of artificial intelligence reading of chest X-rays for enhanced TB diagnosis and elimination</h3></div>
+<div class="cite">Geric C, Qin ZZ, Denkinger CM, Kik SV, Marais B, Anjos A, David PM, Ahmad Khan F, Trajman A. Int J Tuberc Lung Dis 2023 · doi:10.5588/ijtld.22.0687 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10171486/" target="_blank" rel="noopener">PMC10171486</a></div>
+<dl class="f">
+<dt>유형</dt><dd>최신 근거 종합 리뷰</dd>
+<dt>주요 내용</dt><dd><ul><li>CAD는 유증상 진료 환경과 인구 기반 검진 모두에서 높은 민감도를 보이며, 정확도가 판독의와 비슷한 수준임</li><li>환경·하위 집단에 따라 진단 성능이 달라, 사전에 정해진 임계값을 그대로 쓰기보다 사용 기관이 임계값을 직접 정해야 함. 다만 이를 위한 자원·데이터가 부족한 기관이 있음</li><li>잦은 버전 업데이트가 표준화와 제품 간 비교를 어렵게 함</li><li>소아 결핵 진단에는 검증되지 않았고, 결핵 이외 이상소견 검출 정확도도 아직 평가되지 않음</li><li>건강 불평등을 키우지 않도록 경제·정책 측면의 규제가 필요함</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">결핵 이외 이상소견 검출 정확도가 미평가 영역으로 남아 있음. 이상소견 검출을 우선하는 본 과제의 방향이 기존 제품과 차별화될 수 있는 지점임</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">3</span><h3>AI for Detection of Tuberculosis: Implications for Global Health</h3></div>
+<div class="cite">Hwang EJ, Jeong WG, David PM, Arentz M, Ruhwald M, Yoon SH. Radiol Artif Intell 2024 · doi:10.1148/ryai.230327 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10982823/" target="_blank" rel="noopener">PMC10982823</a></div>
+<dl class="f">
+<dt>유형</dt><dd>리뷰 및 비판적 평가(CLAIM 체크리스트 기준)</dd>
+<dt>주요 내용</dt><dd><ul><li>2010년대 이후 흉부 X선의 역할이 결핵 진단 보조에서 분류(triage)·검진으로 넓어졌으며, 딥러닝 기반 CAD 성능이 전문가 수준에 근접함</li><li>현재 상용 TB CAD 소프트웨어의 개발 과정 보고 수준을 CLAIM(의료영상 AI 체크리스트) 기준으로 평가함</li><li>확대 적용의 고려 사항으로 제조사와 독립된 검증, 경제·정책적 측면, 윤리 문제, 결핵 이외 질환으로의 확장 가능성을 논의함</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">국내 연구진(서울대병원 영상의학과) 문헌임. CLAIM 항목은 본 과제의 결과 보고 기준(TRIPOD+AI/CLAIM)과 같아, 개발 문서와 논문 작성 시 점검표로 활용할 수 있음</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">4</span><h3>Early user perspectives on using computer-aided detection software for interpreting chest X-ray images to enhance access and quality of care for persons with tuberculosis</h3></div>
+<div class="cite">Creswell J, Vo LNQ, Qin ZZ, Muyoyeta M, Tovar M, Wong EB, et al. BMC Glob Public Health 2023 · doi:10.1186/s44263-023-00033-2 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11622860/" target="_blank" rel="noopener">PMC11622860</a></div>
+<dl class="f">
+<dt>유형</dt><dd>현장 경험 종합(관점 논문)</dd>
+<dt>주요 내용</dt><dd><ul><li>2021년 WHO 권고 이후 결핵 고부담 9개국의 초기 사용 경험을 모음</li><li>배포 방식, 임계값과 사용 사례(검진·분류) 선택, 확대 적용에 관한 실무 지침과 모범 사례를 제시함</li><li>주로 WHO 지침에 포함된 3개 제품(CAD4TB, INSIGHT CXR, qXR) 기반 경험임</li><li>적절한 임상 활용과 비용을 고려한 배포가 없으면 환자가 기술의 혜택을 받지 못할 수 있다고 지적함</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">사용 사례별 임계값 선택 경험은 사용적합성(IEC 62366-1) 검토와 사용 설명서의 임계값 안내 항목을 작성할 때 참고할 수 있음</dd>
+</dl>
+</div>
+</div>
+
+<div class="card">
+<h2>B. 상용 제품의 임상 성능</h2>
+<p class="desc">메타분석과 같은 데이터로 여러 제품을 독립적으로 비교한 평가 연구임.</p>
+
+<div class="paper">
+<div class="ptitle"><span class="n">5</span><h3>Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy</h3></div>
+<div class="cite">Tavaziva G, … Ahmad Khan F. Clin Infect Dis 2022;74(8):1390–1400 (온라인 2021) · doi:10.1093/cid/ciab639 · <a href="https://pubmed.ncbi.nlm.nih.gov/34286831/" target="_blank" rel="noopener">PMID 34286831</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9049274" target="_blank" rel="noopener">PMC9049274</a> <span class="tag green">WHO 권고 근거</span></div>
+<dl class="f">
+<dt>설계</dt><dd>개별환자자료(IPD) 진단정확도 메타분석(PRISMA-IPD). 적격 연구 7건 중 IPD를 받은 4건 포함</dd>
+<dt>데이터</dt><dd>파키스탄·남아프리카공화국·탄자니아·잠비아의 유증상 자가 내원자 3,727명. 결핵 양성 645명(17%), HIV 감염자 621명(17%)</dd>
+<dt>대상 제품</dt><dd>CAD4TB v6, Lunit INSIGHT CXR v3.1.0.0, qXR v2</dd>
+<dt>참조표준</dt><dd>객담 배양 또는 핵산증폭검사(Xpert MTB/RIF) 1회 이상 양성</dd>
+<dt>주요 결과</dt><dd><ul><li>AUC: CAD4TB 0.83(0.82–0.84), Lunit 0.83(0.79–0.86), qXR 0.85(0.83–0.88)</li><li>통합 민감도 90%가 되는 임계값에서 특이도: CAD4TB 56.9%, Lunit 54.1%, qXR 60.5%</li><li>개발사 권장 임계값: Lunit 민감도 87.7%·특이도 59.2%, qXR 민감도 84.0%·특이도 69.1%</li><li>HIV 감염자에서 민감도 감소: CAD4TB·qXR 각각 −13.4%p. 도말 음성에서 감소: CAD4TB −12.3%p, Lunit −17.2%p, qXR −16.6%p</li><li>결핵 과거력이 있으면 특이도가 크게 낮아짐(CAD4TB 26.6% vs 66.8%). 고령일수록 특이도가 낮아짐</li></ul></dd>
+<dt>한계</dt><dd>같은 임계값이라도 연구 간 정확도 차이가 있음. 영유아에서는 검증되지 않음</dd>
+<dt>결론</dt><dd>판독의와 비슷한 정확도의 고민감도 배제(rule-out) 검사로 쓸 수 있음. 임계값은 각 기관의 환자 집단에서, HIV·도말 상태별로 정해야 함</dd>
+<dt>과제 시사점</dt><dd class="imp">WHO 권고의 근거가 된 수치임. 배양 확진 기준 민감도 90%에서 특이도가 55~61%에 그친 점은 본 과제 성능 목표를 정할 때 현실적인 비교 기준이 됨. 결핵 과거력이 특이도를 크게 낮추므로, 협회 데이터에서도 과거력 정보를 확보해 하위 집단 분석을 계획할 필요가 있음</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">6</span><h3>A systematic review and meta-analysis of artificial intelligence software for tuberculosis diagnosis using chest X-ray imaging</h3></div>
+<div class="cite">Han ZL, Zhang YY, Li J, et al. J Thorac Dis 2025;17(5) · doi:10.21037/jtd-2025-604 · PROSPERO CRD420250632836 · <a href="https://jtd.amegroups.org/article/view/100658/html" target="_blank" rel="noopener">JTD</a></div>
+<dl class="f">
+<dt>설계</dt><dd>진단정확도 체계적 문헌고찰·메타분석(PRISMA-DTA, QUADAS-2). PubMed·Embase·Web of Science·Cochrane을 2024.12.19까지 검색</dd>
+<dt>데이터</dt><dd>15개국 임상 연구 21건. 연구별 표본 392~38,961명</dd>
+<dt>대상 제품</dt><dd>CAD4TB(v3·v5·v6·v7), Lunit INSIGHT CXR(v3.1.0·v4.9.0 등), qXR(v2·v3), JF CXR-1(v2·v3.0), InferRead DR Chest(v1·v2)</dd>
+<dt>참조표준</dt><dd>혼재: Xpert, 배양, 도말, 임상 진단, 세균학적 확진. 10건은 복합 기준 사용</dd>
+<dt>주요 결과</dt><dd><ul><li>통합 민감도/특이도/AUC: CAD4TB 91%/60%/0.90, Lunit 90%/63%/0.91, qXR 90%/64%/0.89, JF CXR-1 86%/80%/0.90, InferRead 89%/59%/0.82</li><li>버전별: qXR v2 89%/62% → v3 91%/67%. CAD4TB v3 특이도 48% → v7 63%</li><li>임계값 효과는 유의하지 않음</li></ul></dd>
+<dt>한계</dt><dd>성인 중심, 참조표준 혼재, 고부담국 중심</dd>
+<dt>결론</dt><dd>AI가 CXR 결핵 진단 보조에 우수한 성능을 보인다고 서술하면서도, 평가한 제품 모두 WHO 기준(민감도 90%·특이도 70%)에는 미달한다고 밝힘</dd>
+<dt>과제 시사점</dt><dd class="imp">가장 최근의 다제품 메타분석임. 상용 제품의 통합 특이도가 60~64% 수준이어서, 이상소견 검출 모델에서도 위양성 관리가 핵심 과제가 될 것으로 판단됨</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">7</span><h3>Benchmarking the diagnostic test accuracy of certified AI products for screening pulmonary tuberculosis in digital chest radiographs: Preliminary evidence from a rapid review and meta-analysis</h3></div>
+<div class="cite">Hua D, Nguyen K, Petrina N, Young N, Cho JG, Yap A, Poon SK. Int J Med Inform 2023 · doi:10.1016/j.ijmedinf.2023.105159 · <a href="https://pubmed.ncbi.nlm.nih.gov/37549498/" target="_blank" rel="noopener">PMID 37549498</a></div>
+<dl class="f">
+<dt>설계</dt><dd>신속 문헌고찰·메타분석. 인허가(certified) 제품만 대상으로 하고 미생물학적 참조표준과 비교함. 2022.06–09 4개 DB 검색, QUADAS-2와 연구비 출처로 편향 평가</dd>
+<dt>데이터</dt><dd>3,642건 중 10건이 기준을 충족했고, 편향 평가 후 8건을 메타분석함</dd>
+<dt>주요 결과</dt><dd><ul><li>qXR v2: 민감도 0.944(0.887–0.973), 특이도 0.692(0.549–0.805)</li><li>Lunit INSIGHT CXR v3.1: 민감도 0.853(0.787–0.901), 특이도 0.646(0.627–0.665)</li><li>CAD4TB v3.07: 민감도 0.917(0.848–0.956), 특이도 0.371(0.336–0.408)</li><li>전체: 민감도 0.903(0.859–0.934), 특이도 0.526(0.409–0.641), DOR 2.31</li></ul></dd>
+<dt>한계</dt><dd>포함 연구 수가 적고 저부담 환경 자료가 부족함</dd>
+<dt>결론</dt><dd>제품 간 정확도 편차가 큼. 전반적으로 민감도는 높고 특이도는 중간 수준이며 시간이 지나며 개선되는 추세임</dd>
+<dt>과제 시사점</dt><dd class="imp">한국은 결핵 중부담국으로, 저부담 환경 근거가 부족하다는 지적은 국내 데이터 기반 검증의 의의를 설명하는 근거로 활용할 수 있음</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">8</span><h3>Tuberculosis detection from chest x-rays for triaging in a high tuberculosis-burden setting: an evaluation of five artificial intelligence algorithms</h3></div>
+<div class="cite">Qin ZZ, Ahmed S, Sarker MS, Paul K, Adel ASS, Naheyan T, Barrett R, Banu S, Creswell J. Lancet Digit Health 2021;3:e543–54 · doi:10.1016/S2589-7500(21)00116-3 · <a href="https://arxiv.org/abs/2006.05509" target="_blank" rel="noopener">arXiv 사전 공개본</a></div>
+<dl class="f">
+<dt>설계</dt><dd>후향적 독립 비교 평가. 어떤 AI 학습에도 쓰이지 않은 데이터 사용</dd>
+<dt>데이터</dt><dd>방글라데시 다카 결핵 검진센터 3곳의 15세 이상 연속 등록자 23,954명(2014.05–2016.10)</dd>
+<dt>대상 제품</dt><dd>CAD4TB v7, InferRead DR v2, Lunit INSIGHT CXR v4.9.0, JF CXR-1 v2, qXR v3, 그리고 영상의학과 전문의 3명</dd>
+<dt>참조표준</dt><dd>Xpert MTB/RIF</dd>
+<dt>주요 결과</dt><dd><ul><li>AUC: qXR 90.81%, CAD4TB 90.34%, Lunit 88.61%, InferRead 84.90%, JF CXR-1 84.89%</li><li>5개 제품 모두 판독의보다 유의하게 우수함</li><li>민감도 90%에서 WHO TPP를 충족한 제품은 qXR(특이도 74.3%)과 CAD4TB(72.9%)뿐임</li><li>5개 제품 모두 민감도 90% 이상을 유지하면서 Xpert 검사 수를 50% 줄임</li><li>60세 초과 고령과 결핵 과거력이 있는 집단에서 모든 제품의 성능이 낮아짐</li></ul></dd>
+<dt>평가 틀</dt><dd>민감도, Xpert 검사 회피 비율, 검사 필요 수(NNT)를 함께 보는 새 평가 틀을 제시해 제품과 임계값 선택에 활용하도록 함</dd>
+<dt>과제 시사점</dt><dd class="imp">국내 결핵 환자 중 고령 비율이 높아 고령에서 성능이 낮아지는 문제가 직접 관련됨. 검사 회피 비율·NNT 지표는 확진 검사 연계 효과를 설명하는 지표로 활용할 수 있음</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">9</span><h3>Independent evaluation of 12 artificial intelligence solutions for the detection of tuberculosis</h3></div>
+<div class="cite">Codlin AJ, Dao TP, Vo LNQ, Forse RJ, et al. Sci Rep 2021;11:23895 · doi:10.1038/s41598-021-03265-0 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668935/" target="_blank" rel="noopener">PMC8668935</a></div>
+<dl class="f">
+<dt>설계</dt><dd>독립 평가용 CXR 영상 라이브러리를 경력이 다른 결핵 임상의 2명(전문가·중급)이 맹검으로 재판독하고, 12개 CAD 제품으로 처리해 비교함. 각 판독의의 민감도에 맞춘 임계값에서 성능 비교</dd>
+<dt>데이터</dt><dd>베트남 검진 영상 약 1,032건(#6 Han 2025 표 기준, 원문 미확인)</dd>
+<dt>참조표준</dt><dd>Xpert MTB/RIF</dd>
+<dt>주요 결과</dt><dd><ul><li>전문가 판독의 수준: Qure.ai, DeepTek, Delft Imaging, JF Healthcare, OXIPIT, Lunit(6개)</li><li>중급 판독의 수준에만 해당: Infervision</li><li>중급 판독의보다 유의하게 우수: Qure.ai, Delft Imaging, Lunit</li><li>대부분 제품이 결핵 과거력이 있는 참여자에서 성능이 유의하게 낮음. 일부 제품은 촬영 장비에 따라 성능이 달라짐</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">장비에 따른 성능 차이가 보고되어, 협회 데이터의 장비 정보(현재 익명화 과정에서 제조사 태그가 제거됨) 확보와 다장비 검증의 필요성을 뒷받침함</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">10</span><h3>Comparing different versions of computer-aided detection products when reading chest X-rays for tuberculosis</h3></div>
+<div class="cite">Qin ZZ, et al. PLOS Digit Health 2022;1(6):e0000067 · doi:10.1371/journal.pdig.0000067 · <a href="https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000067" target="_blank" rel="noopener">PLOS</a></div>
+<dl class="f">
+<dt>설계</dt><dd>후향적 환자-대조군 진단정확도 연구(양성:음성 1:2 매칭)</dd>
+<dt>데이터</dt><dd>방글라데시 다카 icddr,b 검진센터 12,890장(Xpert 양성 4,308·음성 8,582)</dd>
+<dt>대상 제품</dt><dd>CAD4TB v6·v7, qXR v2·v3</dd>
+<dt>참조표준</dt><dd>Xpert MTB/RIF</dd>
+<dt>주요 결과</dt><dd><ul><li>AUC: CAD4TB v6 0.823 → v7 0.903, qXR v2 0.872 → v3 0.906</li><li>민감도 90%에서 특이도: CAD4TB v7 72.8%, qXR v3 74.2%</li><li>특이도 70%에서 민감도: CAD4TB v6 80.9% → v7 91.5%, qXR v2 88.2% → v3 92.3%</li><li>판독의: 민감도 88.2%, 특이도 62.8%</li><li>같은 임계값(60)이라도 CAD4TB v6은 민감도 92%·Xpert 43% 절감, v7은 민감도 88%·55% 절감으로 달라짐</li></ul></dd>
+<dt>한계</dt><dd>배양 참조표준 없음, Xpert Ultra 미사용, 15세 미만 제외, 단일 국가 자료</dd>
+<dt>권고</dt><dd>새 버전은 새 제품으로 보고 재검증해야 함. 도입 전 현지 데이터로 평가하고, 업데이트 후 임계값을 다시 조정해야 함</dd>
+<dt>과제 시사점</dt><dd class="imp">모델 업데이트 시 같은 임계값에서도 성능이 달라지므로, 인허가 이후 변경 관리(IEC 62304, 변경 허가)와 재검증 계획을 미리 수립할 필요가 있음</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">11</span><h3>Diagnostic accuracy of three computer-aided detection systems for detecting pulmonary tuberculosis on chest radiography when used for screening: Analysis of an international, multicenter migrants screening study</h3></div>
+<div class="cite">Gelaw SM, Kik SV, Ruhwald M, Ongarello S, et al. PLOS Glob Public Health 2023 · doi:10.1371/journal.pgph.0000402 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10348531/" target="_blank" rel="noopener">PMC10348531</a></div>
+<dl class="f">
+<dt>설계</dt><dd>후향적 독립 평가. 미생물학적 참조표준(MRS)과 영상의학적 참조표준(RadRS) 두 가지로 비교</dd>
+<dt>데이터</dt><dd>국제이주기구(IOM)의 미국행 이주민 출국 전 결핵 검진 데이터베이스. RadRS 분석 2,812명, 이 중 미생물 검사 결과가 있는 1,769명(62.9%)을 MRS 분석에 사용</dd>
+<dt>대상 제품</dt><dd>CAD4TB v6, Lunit INSIGHT v4.9.0, qXR v2(오프라인 구동), 그리고 전문 영상의학과 의사 2명의 맹검 재판독</dd>
+<dt>주요 결과</dt><dd><ul><li>MRS 기준 AUC: Lunit 0.85, qXR 0.75, CAD4TB 0.71</li><li>특이도 70%에서 민감도가 가장 높은 제품은 Lunit(81.4%). 민감도 90%에서 특이도도 Lunit이 가장 높음(54.5%)</li><li>RadRS 기준 AUC: CAD4TB 0.87, Lunit 0.87, qXR 0.81</li><li>판독의는 민감도 98.3%, 특이도 13.7%</li></ul></dd>
+<dt>결론</dt><dd>세 제품의 검진 정확도는 대체로 비슷하며 전문 판독의와 견줄 만함</dd>
+<dt>과제 시사점</dt><dd class="imp">외국인 검진 데이터라는 점에서 협회의 외국인 이중판독 데이터 활용 검토와 직접 비교할 수 있는 선행 사례임. 참조표준(영상 vs 미생물)에 따라 제품 순위가 바뀐다는 점은 이상소견 모델(영상 기준)과 결핵 모델(미생물 기준)의 평가를 분리해야 하는 근거가 됨</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">12</span><h3>Computer aided detection or artificial intelligence for chest X-ray in early detection of tuberculosis</h3></div>
+<div class="cite">말레이시아 보건부 보건의료기술평가(HTA) · <a href="https://moh.gov.my/moh/resources/Penerbitan/Penilaian%20Teknologi%20Kesihatan%20(HTA)/ES_COMPUTER_AIDED-DETECTION_OR_ARTIFICIAL_INTELLIGENCE_FOR_CHEST_X-RAY_IN_EARLY_DETECTION_OF_TUBERCULOSIS.pdf" target="_blank" rel="noopener">요약본 PDF</a></div>
+<dl class="f">
+<dt>유형</dt><dd>정부 기관의 기술 평가 보고서</dd>
+<dt>주요 내용</dt><dd>상용 CAD의 정확도·버전별 성능(예: CAD4TB v7 AUC 0.903 vs v6 0.823, qXR v3 0.906 vs v2 0.872)을 종합해 국가 도입 여부를 검토함</dd>
+<dt>과제 시사점</dt><dd class="imp">국가 단위 도입 검토 시 요구되는 근거의 형태를 보여 주는 사례로, 향후 국내 보건의료기술평가 대응 시 참고할 수 있음</dd>
+</dl>
+</div>
+</div>
+
+<div class="card">
+<h2>C. AI 기법 전반의 체계적 문헌고찰</h2>
+<p class="desc">학술 모델까지 포함한 진단 정확도 리뷰임. 모델 개발 방법론, 데이터셋 설계, 편향 관리에 참고함.</p>
+
+<div class="paper">
+<div class="ptitle"><span class="n">13</span><h3>A systematic review of the diagnostic accuracy of artificial intelligence-based computer programs to analyze chest x-rays for pulmonary tuberculosis</h3></div>
+<div class="cite">Harris M, Qi A, Jeagal L, et al. PLoS One 2019;14(9):e0221339 · PROSPERO CRD42018073016 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6719854/" target="_blank" rel="noopener">PMC6719854</a></div>
+<dl class="f">
+<dt>설계</dt><dd>체계적 문헌고찰(메타분석 없음). MEDLINE·EMBASE·PubMed·Scopus, 2005.01–2019.02 검색</dd>
+<dt>데이터</dt><dd>4,712건 중 53건 포함(개발 연구 40건, 임상 연구 13건)</dd>
+<dt>주요 결과</dt><dd><ul><li>AUC 중앙값: 개발 연구 0.88 vs 임상 연구 0.75(p=0.004)</li><li>딥러닝 0.91 vs 기존 머신러닝 0.82(p=0.001)</li><li>개발 연구의 80%(32/40)가 학습과 시험에 같은 데이터베이스를 쓰거나 이를 보고하지 않음</li><li>개발 연구의 참조표준 편향 위험이 높음(88%)</li></ul></dd>
+<dt>결론</dt><dd>유망하나 대부분 개발에 집중했고 임상 평가가 부족함</dd>
+<dt>과제 시사점</dt><dd class="imp">개발 단계 성능이 임상 성능보다 크게 높게 나오는 경향이 정량적으로 확인됨. 학습·시험 데이터의 기관 분리와 미생물학적 참조표준 사용이 신뢰도 확보의 핵심임</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">14</span><h3>Computer-aided detection of pulmonary tuberculosis on digital chest radiographs: a systematic review</h3></div>
+<div class="cite">Pande T, Cohen C, Pai M, Ahmad Khan F. Int J Tuberc Lung Dis 2016 · doi:10.5588/ijtld.15.0926</div>
+<dl class="f">
+<dt>설계</dt><dd>체계적 문헌고찰. 2010.01–2015.12, 4개 DB. 미생물학적 참조표준(도말·배양·PCR)과 비교한 연구만 포함</dd>
+<dt>데이터</dt><dd>455건 중 5건 포함. 결핵 유병률 18~60%, HIV 유병률 33~68%</dd>
+<dt>주요 결과</dt><dd><ul><li>5건 모두 당시 유일한 상용 소프트웨어였던 CAD4TB를 평가함</li><li>AUC 0.71–0.84. 민감도를 높이는 설정은 특이도를 크게 낮춤</li><li>전향 연구 2건은 편향 위험이 낮고, 후향 연구 3건은 높음</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">딥러닝 이전 세대의 기준선임. 결핵·HIV 유병률이 낮은 환경으로의 일반화가 제한된다는 지적은 국내 적용 근거 마련의 필요성과 연결됨</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">15</span><h3>A Systematic Review of Deep Learning Techniques for Tuberculosis Detection From Chest Radiograph</h3></div>
+<div class="cite">Oloko-Oba M, Viriri S. Front Med (Lausanne) 2022;9:830515 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8960068/" target="_blank" rel="noopener">PMC8960068</a></div>
+<dl class="f">
+<dt>설계</dt><dd>체계적 문헌고찰(PRISMA, 메타분석 없음). Scopus·IEEE Xplore·Web of Science·PubMed, 2017.01–2021.09</dd>
+<dt>데이터</dt><dd>딥러닝 연구 62건</dd>
+<dt>주요 결과</dt><dd><ul><li>Montgomery·Shenzhen 공개 데이터셋 사용이 가장 많음(그 외 NIH ChestX-ray, RSNA, MIMIC-CXR, JSRT 등)</li><li>보고 정확도 81.25~99.92%</li><li>약 80%가 학습과 시험에 같은 CXR을 쓰거나 이를 보고하지 않음</li></ul></dd>
+<dt>권고</dt><dd>병변 마스크를 포함한 표준 공개 데이터셋 구축, 서로 다른 데이터셋 간 학습·시험(예: Shenzhen으로 학습, Montgomery로 시험), 임상 평가 확대</dd>
+<dt>과제 시사점</dt><dd class="imp">공개 데이터셋 기반 고성능 보고는 임상 성능을 대변하지 못함. 병변 마스크 수준의 레이블링은 본 과제 레이블링 설계와 직접 관련됨</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">16</span><h3>Diagnostic Accuracy of the Artificial Intelligence Methods in Medical Imaging for Pulmonary Tuberculosis: A Systematic Review and Meta-Analysis</h3></div>
+<div class="cite">Zhan Y, Wang Y, Zhang W, et al. J Clin Med 2023;12(1):303 (온라인 2022.12) · PROSPERO CRD42022379114 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9820940/" target="_blank" rel="noopener">PMC9820940</a></div>
+<dl class="f">
+<dt>설계</dt><dd>진단정확도 체계적 문헌고찰·메타분석. MEDLINE·Embase, 2022.11까지</dd>
+<dt>데이터</dt><dd>61건(임상 23건, 개발 38건), 124,959명. CXR과 CT 포함(임상 연구는 모두 CXR)</dd>
+<dt>주요 결과</dt><dd><ul><li>임상 연구: 민감도 91%(89–93), 특이도 65%(54–75)</li><li>개발 연구: 민감도 94%(89–96), 특이도 95%(91–97)</li><li>개발 연구 38건 중 27건이 공개 데이터셋을 쓰고, 외부 검증은 9건뿐임</li><li>임계값을 사전에 정한 연구는 임상 30%(7/23), 개발 18%(7/38)에 불과함</li><li>이질성이 매우 큼(임상 특이도 I² 99.87%)</li></ul></dd>
+<dt>결론</dt><dd>대규모 검진에서 활용 가능성이 있으나, AI 전용 보고 기준과 다기관 시험이 필요함</dd>
+<dt>과제 시사점</dt><dd class="imp">개발(95%)과 임상(65%)의 특이도 차이가 큼. 임계값 사전 지정(STARD 2015)과 외부 검증을 임상시험 계획서에 명시하는 것이 차별화 요소가 됨</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">17</span><h3>Machine and Deep Learning for Tuberculosis Detection on Chest X-Rays: Systematic Literature Review</h3></div>
+<div class="cite">Hansun S, Argha A, Liaw ST, Celler BG, Marks GB. J Med Internet Res 2023 · doi:10.2196/43154 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10365622" target="_blank" rel="noopener">PMC10365622</a></div>
+<dl class="f">
+<dt>설계</dt><dd>체계적 문헌고찰(PRISMA, QUADAS-2). Scopus·PubMed·IEEE에서 309건 확인, 47건 포함, 혼동행렬을 제공한 10건으로 메타분석</dd>
+<dt>주요 결과</dt><dd><ul><li>Shenzhen(36건)·Montgomery(29건) 데이터셋 사용이 가장 많음</li><li>딥러닝 34건, 머신러닝 7건. ResNet-50(11), VGG-16(8), VGG-19(7), AlexNet(6) 순</li><li>대부분 영상의학과 판독 보고서를 참조표준으로 사용함</li><li>머신러닝은 정확도(평균 약 93.7%)·민감도(약 92.6%)가, 딥러닝은 AUC(약 92.1%)가 높게 보고됨</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">학술 모델 대부분이 판독 보고서 기준이라 미생물학적 확진 기준 성능과 차이가 있음. 본 과제의 확진 연결 데이터(약 400건)의 가치를 설명하는 근거가 됨</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">18</span><h3>Diagnostic Performance of Artificial Intelligence-Based Methods for Tuberculosis Detection: Systematic Review</h3></div>
+<div class="cite">Hansun S, Argha A, Bakhshayeshi I, et al. J Med Internet Res 2025 · doi:10.2196/69068 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11928776/" target="_blank" rel="noopener">PMC11928776</a></div>
+<dl class="f">
+<dt>설계</dt><dd>체계적 문헌고찰(PRISMA 2020, QUADAS-2). Scopus·PubMed·ACM에서 1,146건 확인, 152건 포함. 영상·분자/생화학·생리 지표 등 모든 데이터 유형 포함</dd>
+<dt>주요 결과</dt><dd><ul><li>영상 지표 기반 연구 84.9%, 딥러닝 80.3%. VGG-16(24.3%), ResNet-50(21.7%), DenseNet-121(12.5%) 순</li><li>모델 개발 연구가 94.1%, 단일 모달리티가 92.8%임</li><li>평균 정확도 91.93%, AUC 93.48%, 민감도 92.77%, 특이도 92.39%</li><li>데이터 유형별 평균 정확도: 영상 92.45%, 분자/생화학 89.03%, 생리 지표 84.21%</li></ul></dd>
+<dt>과제 시사점</dt><dd class="imp">보고 성능의 대부분이 개발 연구에서 나온 값임. 다중 모달리티(영상+임상 정보) 결합 연구가 7% 수준으로 적어, 후속 연구의 확장 방향으로 고려할 수 있음</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">19</span><h3>Tuberculosis diagnosis using artificial intelligence: current trends and future prospects</h3></div>
+<div class="cite">Mbulayi O, Djungu SJ, Aketi L, et al. Front Med (Lausanne) 2025 · doi:10.3389/fmed.2025.1569615 · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12825227/" target="_blank" rel="noopener">PMC12825227</a> <span class="tag blue">객담 도말 AI</span></div>
+<dl class="f">
+<dt>유형</dt><dd>리뷰</dd>
+<dt>주요 내용</dt><dd>현미경 영상에서 결핵균(bacilli)을 자동 검출하는 머신러닝 모델 문헌을 정리함. 결핵균이 작고 수가 적어 현미경 검출률이 낮고 오진이 생기는 문제를 AI로 보완하는 방향을 다룸</dd>
+<dt>과제 시사점</dt><dd class="imp">CXR 이외 영역(객담 도말)의 AI 동향 파악용 문헌임</dd>
+</dl>
+</div>
+
+<div class="paper">
+<div class="ptitle"><span class="n">20</span><h3>Integration of AI and ML in Tuberculosis (TB) Management: From Diagnosis to Drug Discovery</h3></div>
+<div class="cite">Memon S, Bibi S, He G. Diseases 2025 · doi:10.3390/diseases13060184 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12192536" target="_blank" rel="noopener">PMC12192536</a></div>
+<dl class="f">
+<dt>유형</dt><dd>내러티브 리뷰</dd>
+<dt>주요 내용</dt><dd>객담 도말·배양·CXR 등 기존 진단법과 AI 기반 진단의 장단점을 비교하고, SVM·랜덤포레스트 등 머신러닝과 CNN 기반 영상 분석의 활용을 정리함. 진단부터 신약 개발까지 결핵 관리 전반의 AI 활용을 다룸. CAD4TB·Lunit INSIGHT·qXR·InferRead DR Chest를 산업용 수준의 주요 도구로 언급함</dd>
+<dt>과제 시사점</dt><dd class="imp">결핵 관리 전반의 AI 활용 개관용 문헌임</dd>
+</dl>
+</div>
+</div>
+
+<div class="card">
+<h2>D. 정책·참고 자료</h2>
+<table>
+<tr><th>자료</th><th>내용</th></tr>
+<tr><td>WHO. <i>Use of computer-aided detection software for tuberculosis screening: WHO policy statement</i>. 2025.06 <small><a href="https://www.who.int/publications/i/item/9789240110373" target="_blank" rel="noopener">WHO</a> · ISBN 978-92-4-011037-3</small></td><td><ul style="margin:0;padding-left:18px"><li>2021년 권고는 3개 제품 근거였으나, 이후 새 버전과 새 제품이 출시되어 FIND 독립 검증 플랫폼에서 평가함. 2025.01 WHO 기술자문그룹(TAG) 검토</li><li>15세 이상에서 WHO 성능 기준을 충족한 CAD 제품은 6종임(제품명은 보고서 본문에 수록, 미확인)</li><li>15세 미만 아동·청소년 대상 CAD 사용은 아직 권고하지 않음</li></ul></td></tr>
+<tr><td>WHO TB Knowledge Sharing Platform 4.1 <small><a href="https://tbksp.who.int/en/node/1416" target="_blank" rel="noopener">tbksp.who.int</a></small></td><td>결핵 프로그램에서 CAD를 고르고 사용할 때의 고려 사항(국내외 인허가 여부, 제품·버전별로 다른 임계값, 현지 보정)</td></tr>
+<tr><td>FIND · Stop TB Partnership AI4HLTH <small><a href="https://www.ai4hlth.org" target="_blank" rel="noopener">ai4hlth.org</a></small></td><td>개발사 설문을 바탕으로 정기 갱신하는 상용 CAD 제품 데이터베이스(#1 문헌 기반)</td></tr>
+</table>
+</div>
+
+<p class="note">※ #8·#10·#13·#15·#16은 원문, #5·#6은 원문 일부와 초록, 나머지는 초록(Europe PMC·PubMed) 기준으로 작성함(2026.12.09). #9의 데이터 규모는 #6 문헌의 표에서 인용한 값임. 과제 시사점은 작성자의 검토 의견이며 확정 사항이 아님. 인용하거나 인허가 문서에 반영하기 전에 원문 확인이 필요함. 기침음 AI 등 CXR·객담 도말 이외 상용 제품을 다룬 체계적 문헌고찰은 이번 검색에서 찾지 못함(미확인).</p>
+</div>
+</body>
+</html>
